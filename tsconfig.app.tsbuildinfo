@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/previewcomparison.tsx","./src/utils/batchutils.ts","./src/utils/pdfpipeline.ts","./src/workers/invertpixels.ts","./src/workers/invertworker.ts"],"version":"5.9.3"}
